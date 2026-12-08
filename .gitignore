@@ -1,0 +1,6 @@
+/.idea
+/cmake-build-debug
+/cmake-build-debug-vs
+/cmake-build-release
+/cmake-build-release-vs
+sctl.json
