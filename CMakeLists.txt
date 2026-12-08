@@ -1,6 +1,9 @@
 cmake_minimum_required(VERSION 4.3)
 project(sctl)
 
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
 set(FTXUI_BUILD_MODULES ON)
 set(FTXUI_ENABLE_INSTALL OFF)
 add_subdirectory("${CMAKE_CURRENT_LIST_DIR}/third_party/ftxui")
@@ -8,7 +11,6 @@ add_subdirectory("${CMAKE_CURRENT_LIST_DIR}/third_party/ftxui")
 add_subdirectory("${CMAKE_CURRENT_LIST_DIR}/third_party/glaze")
 
 add_executable(sctl)
-target_compile_features(sctl PRIVATE cxx_std_23)
 target_link_libraries(sctl PRIVATE ftxui::modules glaze::glaze fwpuclnt ws2_32)
 target_sources(sctl PRIVATE
   FILE_SET CXX_MODULES
